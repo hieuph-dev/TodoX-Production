@@ -1,6 +1,6 @@
 import express, { response } from "express"
-import taskRoutes from "./routes/taskRoutes.js"
-import { connectDB } from "./config/db.js"
+import taskRoutes from "./src/routes/taskRoutes.js"
+import { connectDB } from "./src/config/db.js"
 import dotenv from "dotenv"
 import cors from "cors"
 import path from "path"
